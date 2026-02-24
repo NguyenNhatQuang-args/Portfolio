@@ -1,0 +1,238 @@
+#contact {
+  background: linear-gradient(135deg, #837651 0%, #695d38 50%, #70633c 100%);
+  padding-bottom: 40px;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.contact-card {
+  background: rgba(26, 26, 26, 0.8);
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid rgba(172, 140, 67, 0.3);
+}
+
+.contact-card h3 {
+  font-size: 2.2rem;
+  color: #ac8c43;
+  margin-bottom: 20px;
+}
+
+.contact-card p {
+  font-size: 1.2rem;
+  color: #ddd;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.contact-info {
+  margin-bottom: 40px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: rgba(172, 140, 67, 0.1);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(172, 140, 67, 0.2);
+}
+
+.info-item:hover {
+  background: rgba(172, 140, 67, 0.2);
+  transform: translateX(10px);
+  border-color: rgba(172, 140, 67, 0.4);
+}
+
+.info-icon {
+  font-size: 1.5rem;
+  color: #ac8c43;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(172, 140, 67, 0.2);
+  border-radius: 50%;
+}
+
+.info-item a,
+.info-item span {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.info-item a:hover {
+  color: #c9a356;
+}
+
+.social-links h4 {
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.social-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.8rem;
+  text-decoration: none;
+  transition: all 0.4s ease;
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.social-icon::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: var(--hover-color);
+  transform: translate(-50%, -50%);
+  transition: all 0.4s ease;
+  z-index: -1;
+}
+
+.social-icon:hover::before {
+  width: 100%;
+  height: 100%;
+}
+
+.social-icon:hover {
+  color: #fff;
+  border-color: var(--hover-color);
+  transform: translateY(-5px) scale(1.1);
+}
+
+.contact-form-wrapper {
+  background: rgba(26, 26, 26, 0.8);
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid rgba(172, 140, 67, 0.3);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  color: #ddd;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 15px;
+  border: 2px solid rgba(172, 140, 67, 0.2);
+  border-radius: 10px;
+  background: rgba(26, 26, 26, 0.6);
+  color: #fff;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #ac8c43;
+  background: rgba(26, 26, 26, 0.8);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-btn {
+  padding: 15px 40px;
+  background: #ac8c43;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  background: #c9a356;
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.footer {
+  margin-top: 60px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(172, 140, 67, 0.3);
+  text-align: center;
+}
+
+.footer p {
+  color: #aaa;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-card,
+  .contact-form-wrapper {
+    padding: 30px 20px;
+  }
+
+  .contact-card h3 {
+    font-size: 1.8rem;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .social-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+}

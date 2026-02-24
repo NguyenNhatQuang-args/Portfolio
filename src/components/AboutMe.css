@@ -1,0 +1,176 @@
+#about {
+  background: linear-gradient(135deg, #837651 0%, #695d38 50%, #70633c 100%);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-text h3 {
+  font-size: 2.5rem;
+  color: #f1cf33;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #f1cf33;
+  margin-bottom: 20px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.stat {
+  text-align: center;
+  padding: 20px;
+  background: rgba(148, 122, 60, 0.1);
+  border-radius: 15px;
+  border: 2px solid rgba(255, 204, 83, 0.3);
+  transition: all 0.3s ease;
+}
+
+.stat:hover {
+  transform: translateY(-5px);
+  border-color: #ac8c43;
+  background: rgba(172, 140, 67, 0.15);
+}
+
+.stat h4 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.stat p {
+  font-size: 1rem;
+  color: #cac8c8;
+  font-weight: bold;
+  margin: 0;
+}
+
+.about-card {
+  position: relative;
+  background: rgba(34, 25, 14, 0.9);
+  border-radius: 20px;
+  padding: 0;
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(241, 186, 3, 0.616);
+  overflow: hidden;
+  transition: all 0.4s ease;
+  width: 350px;
+}
+
+.about-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(172, 140, 67, 0.6);
+}
+
+.card-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(151, 143, 124, 0.08);
+  pointer-events: none;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.profile-image {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-bottom: 3px solid rgba(172, 140, 67, 0.5);
+}
+
+.profile-image::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 500px;
+  background: rgba(172, 140, 67, 0.15);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.about-card:hover .profile-image img {
+  transform: scale(1.08);
+}
+
+/* .card-info {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  padding: 30px;
+  background: rgba(26, 26, 26, 0.8);
+} */
+
+/* .card-info h3 {
+  font-size: 1.8rem;
+  color: #f1cf33;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+} */
+
+/* .card-info p {
+  color: #ddd;
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.6;
+} */
+
+@media (max-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-text h3 {
+    font-size: 2rem;
+  }
+
+  .about-text p {
+    font-size: 1rem;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-image {
+    height: 350px;
+  }
+
+  .profile-image {
+    width: 200px;
+    height: 200px;
+  }
+}
