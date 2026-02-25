@@ -4,7 +4,7 @@
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr));
   gap: 40px;
 }
 
@@ -31,6 +31,8 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
+  display: block;
   transition: transform 0.5s ease;
 }
 
@@ -115,20 +117,91 @@
   transform: translateY(-2px);
 }
 
+/* ── Tablet ── */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+
+  .project-image {
+    height: 220px;
+  }
+}
+
+/* ── Desktop ── */
+@media (min-width: 1200px) {
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 44px;
+  }
+
+  .project-image {
+    height: 280px;
+  }
+
+  .project-info {
+    padding: 36px;
+  }
+
+  .project-info h3 {
+    font-size: 2rem;
+  }
+
+  .project-info p {
+    font-size: 1.15rem;
+  }
+
+  .view-project {
+    font-size: 1.4rem;
+    padding: 16px 34px;
+  }
+}
+
+/* ── Large Desktop ── */
+@media (min-width: 1600px) {
+  .project-image {
+    height: 320px;
+  }
+
+  .project-info h3 {
+    font-size: 2.2rem;
+  }
+}
+
+/* ── Mobile ── */
 @media (max-width: 768px) {
   .projects-grid {
     grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .project-card {
+    width: 100%;
+    max-width: 100%;
   }
 
   .project-image {
     height: 200px;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .project-info {
+    padding: 20px;
   }
 
   .project-info h3 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
   }
 
   .project-info p {
-    font-size: 1rem;
+    font-size: 0.95rem;
   }
 }
