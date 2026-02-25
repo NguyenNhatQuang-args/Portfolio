@@ -31,7 +31,7 @@ section {
   font-weight: bold;
   margin-bottom: 60px;
   text-align: center;
-  color: #ac8c43;
+  color: var(--section-title-color);
   letter-spacing: 2px;
 }
 
