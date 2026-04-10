@@ -11,11 +11,11 @@ const Projects = () => {
 
   const projects = [
     {
-      title: 'E-Commerce Platform',
-      description: 'Full-stack e-commerce application with payment integration, user authentication, and admin dashboard.',
+      title: 'Full-Stack Coffee Shop App',
+      description: 'Full-stack application for a coffee shop with ordering, inventory, and customer management features.',
       tech: ['React', 'ASP.NET Core', 'SQL Server'],
-      link: 'https://github.com/yourusername/project1',
-      image: 'https://via.placeholder.com/400x250/667eea/ffffff?text=E-Commerce'
+      link: 'https://coffe-shop-front-end.vercel.app/',
+      image: 'https://i.postimg.cc/66ZW5hpC/Screenshot-2026-04-10-212402.png'
     },
     {
       title: 'Task Management System',
